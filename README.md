@@ -2,7 +2,7 @@
 
 A real-time electrical monitoring and protection system built on the **ESP32**. It continuously monitors temperature, humidity, voltage and current. When any value goes beyond a safe limit, the system automatically disconnects the load, sounds a buzzer, shows the fault on an LCD, sends a **Telegram** alert, and updates a live **Blynk** IoT dashboard.
 
-Note: This is an educational prototype. Current and voltage faults are demonstrated using a potentiometer and a low-voltage DC sensor. It is \\\\\\\*\\\\\\\*not\\\\\\\*\\\\\\\* designed or rated for direct AC mains protection.
+Note: This is an educational prototype. Current and voltage faults are demonstrated using a potentiometer and a low-voltage DC sensor. It is not designed or rated for direct AC mains protection.
 
 ## Demo
 
