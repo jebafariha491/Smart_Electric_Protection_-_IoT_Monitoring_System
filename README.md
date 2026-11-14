@@ -2,17 +2,33 @@
 
 A real-time electrical monitoring and protection system built on the **ESP32**. It continuously monitors temperature, humidity, voltage and current. When any value goes beyond a safe limit, the system automatically disconnects the load, sounds a buzzer, shows the fault on an LCD, sends a **Telegram** alert, and updates a live **Blynk** IoT dashboard.
 
-> \*\*Note:\*\* This is an educational prototype. Current and voltage faults are demonstrated using a potentiometer and a low-voltage DC sensor. It is \*\*not\*\* designed or rated for direct AC mains protection.
+Note: This is an educational prototype. Current and voltage faults are demonstrated using a potentiometer and a low-voltage DC sensor. It is \\\\\\\*\\\\\\\*not\\\\\\\*\\\\\\\* designed or rated for direct AC mains protection.
 
 ## Demo
 
 **Video:** [Watch the project demo](https://drive.google.com/file/d/1WPe6TwThrp25wZ8IB9Azx2kRGwWSRI5C/view?usp=drive_link)
 
-|Normal operation|High humidity fault|Overcurrent fault|
-|-|-|-|
-|!\[Normal state](images/Prototype1\_normal\_state.png)|!\[High humidity fault](images/Prototype2\_highHumidity.png)|!\[Overcurrent fault](images/Prototype3\_overcurrent.png)|
+###### Normal operation
 
-## Problem Statement
+
+
+!\[Normal state](images/Prototype 1\_normal\_state.png)
+
+
+
+###### High humidity fault
+
+
+
+!\[High humidity fault](images/Prototype2\_highHumidity.png)
+
+
+
+###### Overcurrent fault
+
+
+
+!\[Overcurrent fault](images/Prototype3\_overcurrent.png)Problem Statement
 
 Bangladesh faces frequent voltage fluctuations, load shedding, and sudden current surges when power returns. These damage household and industrial appliances every year. Traditional protection (manual breakers, fuses) is reactive and offers no remote monitoring or alerts. This project provides a low-cost, automated, remotely monitored alternative (approx. ৳1,400-1,700).
 
@@ -104,7 +120,7 @@ The Blynk dashboard relay switch provides the same manual control.
 
 **Install from the Arduino Library Manager:**
 
-* `LiquidCrystal\_I2C` (16x2 I2C LCD)
+* `LiquidCrystal\\\\\\\_I2C` (16x2 I2C LCD)
 * `DHT sensor library` by Adafruit (provides `DHT.h`; also install `Adafruit Unified Sensor` if prompted)
 * `ArduinoJson`
 * `Blynk` (provides `BlynkSimpleEsp32.h`)
@@ -116,11 +132,11 @@ The Blynk dashboard relay switch provides the same manual control.
 3. Fill in your own credentials in the code:
 
 ```cpp
-   #define BLYNK\_AUTH\_TOKEN "YOUR\_BLYNK\_AUTH\_TOKEN"
-   const char\* ssid = "YOUR\_WIFI\_NAME";
-   const char\* pass = "YOUR\_WIFI\_PASSWORD";
-   #define BOT\_TOKEN "YOUR\_TELEGRAM\_BOT\_TOKEN"
-   #define CHAT\_ID "YOUR\_TELEGRAM\_CHAT\_ID"
+   #define BLYNK\\\\\\\_AUTH\\\\\\\_TOKEN "YOUR\\\\\\\_BLYNK\\\\\\\_AUTH\\\\\\\_TOKEN"
+   const char\\\\\\\* ssid = "YOUR\\\\\\\_WIFI\\\\\\\_NAME";
+   const char\\\\\\\* pass = "YOUR\\\\\\\_WIFI\\\\\\\_PASSWORD";
+   #define BOT\\\\\\\_TOKEN "YOUR\\\\\\\_TELEGRAM\\\\\\\_BOT\\\\\\\_TOKEN"
+   #define CHAT\\\\\\\_ID "YOUR\\\\\\\_TELEGRAM\\\\\\\_CHAT\\\\\\\_ID"
    ```
 
 4. Select your ESP32 board and port, then upload.
@@ -131,12 +147,12 @@ The Blynk dashboard relay switch provides the same manual control.
 ```
 ├── README.md
 ├── src/
-│   └── protection\_system/
-│       └── protection\_system.ino
+│   └── protection\\\\\\\_system/
+│       └── protection\\\\\\\_system.ino
 └── images/
-    ├── Prototype1\_normal\_state.png
-    ├── Prototype2\_highHumidity.png
-    └── Prototype3\_overcurrent.png
+    ├── Prototype1\\\\\\\_normal\\\\\\\_state.png
+    ├── Prototype2\\\\\\\_highHumidity.png
+    └── Prototype3\\\\\\\_overcurrent.png
 ```
 
 ## Future Work
